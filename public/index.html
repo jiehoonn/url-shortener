@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>URL Shortener</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <h1>URL Shortener!</h1>
+        <form id="shorten-form">
+            <label for="longurl">Long URL:</label><br>
+            <input type="text" id="longurl" name="longurl"><br><br>
+            <input type="submit" value="Submit">
+        </form>
+        <br>
+        <br>
+        <!-- Display response from API -->
+        <p id="result"></p>
+
+        <h2>All Shortened URLs</h2>
+        <table id="url-table">
+            <thead>
+                <tr>
+                    <th>Short Code</th>
+                    <th>Original URL</th>
+                    <th>Visits</th>
+                    <th>Action</th>
+                </tr>
+            </thead>
+            <tbody id="url-list"></tbody>
+        </table>
+
+        <dialog id="input-modal">
+            <h2>Enter new long url</h2>
+            <form method="dialog">
+                <label for="new-url">Input Field:</label>
+                <input type="text" id="new-url" name="new-url">
+                <div>
+                    <button id="cancel-btn" type="button">Cancel</button>
+                    <button id="confirm-btn" type="submit">OK</button>
+                </div>
+            </form>
+        </dialog>
+
+        <!-- Load JS file -->
+        <script src="script.js"></script>
+    </body>
+</html>
